@@ -1,0 +1,178 @@
+{
+  "lotteries": [
+    {
+      "id": 1001,
+      "type": "Тиражная",
+      "name": "Мечталион",
+      "date": {
+        "start": "29.11.2025",
+        "end": "01.01.2026"
+      },
+      "prize_fund": {
+        "tickets_amount": 30000,
+        "total_fund": 20000000
+      }
+    },
+    {
+      "id": 1002,
+      "type": "Моментальная",
+      "name": "Сдача для удачи",
+      "date": {
+        "start": "14.02.2026",
+        "end": "16.02.2026"
+      },
+      "prize_fund": {
+        "tickets_amount": 10000,
+        "total_fund": 5000000
+      }
+    },
+    {
+      "id": 1003,
+      "type": "Цифровая",
+      "name": "Мираж",
+      "date": {
+        "start": "10.03.2026",
+        "end": "10.04.2026"
+      },
+      "prize_fund": {
+        "tickets_amount": 5000,
+        "total_fund": 3000000
+      }
+    },
+    {
+      "id": 1004,
+      "type": "Моментальная",
+      "name": "Последний шанс",
+      "date": {
+        "start": "13.04.2026",
+        "end": "15.04.2026"
+      },
+      "prize_fund": {
+        "tickets_amount": 1500,
+        "total_fund": 170000
+      }
+    },
+    {
+      "id": 1005,
+      "type": "Моментальная",
+      "name": "В один миг",
+      "date": {
+        "start": "05.04.2026",
+        "end": "07.04.2026"
+      },
+      "prize_fund": {
+        "tickets_amount": 29000,
+        "total_fund": 900000000
+      }
+    }
+  ],
+  "tickets": [
+    {
+      "id": 10001,
+      "price": 100,
+      "benefit": 0,
+      "owner": {
+        "name": "Аферист Рома",
+        "date": "25.12.2025"
+      },
+      "circulation": {
+        "number": 52,
+        "lottery_name": "Мечталион"
+      }
+    },
+    {
+      "id": 10002,
+      "price": 50,
+      "benefit": 50,
+      "owner": {
+        "name": "Васян",
+        "date": "15.02.2026"
+      },
+      "circulation": {
+        "number": 67,
+        "lottery_name": "Сдача для удачи"
+      }
+    },
+    {
+      "id": 10003,
+      "price": 300,
+      "benefit": 0,
+      "owner": {
+        "name": "Айдар Гарипов",
+        "date": "07.04.2026"
+      },
+      "circulation": {
+        "number": 1000,
+        "lottery_name": "Мираж"
+      }
+    },
+    {
+      "id": 10004,
+      "price": 150,
+      "benefit": 3000,
+      "owner": {
+        "name": "Дина Латыпова",
+        "date": "11.04.2026"
+      },
+      "circulation": {
+        "number": 228,
+        "lottery_name": "Последний шанс"
+      }
+    },
+    {
+      "id": 10005,
+      "price": 100,
+      "benefit": 1000000,
+      "owner": {
+        "name": "Юра",
+        "date": "29.03.2026"
+      },
+      "circulation": {
+        "number": 29,
+        "lottery_name": "В один миг"
+      }
+    }
+  ],
+  "prizes": [
+    {
+      "id": 100001,
+      "availability": 10000,
+      "prize_info": {
+        "name": "Билет на следующий розыгрыш",
+        "rank": "Утешительный"
+      }
+    },
+    {
+      "id": 100003,
+      "availability": 5,
+      "prize_info": {
+        "name": "Квартира в центре Москвы",
+        "rank": "Суперприз"
+      }
+    },
+    {
+      "id": 100004,
+      "availability": 10,
+      "prize_info": {
+        "name": "Автомобиль Lada Niva 2025",
+        "rank": "Суперприз"
+      }
+    },
+    {
+      "id": 100002,
+      "availability": 30,
+      "prize_info": {
+        "name": "Поездка в Японию",
+        "rank": "Приз"
+      }
+    },
+    {
+      "id": 100005,
+      "availability": 5000,
+      "prize_info": {
+        "name": "Футболка",
+        "rank": "Приз"
+      }
+    }
+  ]
+}
