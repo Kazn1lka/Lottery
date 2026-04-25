@@ -90,25 +90,25 @@ namespace Lottery
 
             if (category == "Призы" && dataGrid.Columns.Contains("id"))
             {
-            dataGrid.Columns["id"].HeaderText = "ID";
-            dataGrid.Columns["availibility"].HeaderText = "В наличии";
-            dataGrid.Columns["prize_info"].HeaderText = "Приз";
+                dataGrid.Columns["id"].HeaderText = "ID";
+                dataGrid.Columns["availibility"].HeaderText = "В наличии";
+                dataGrid.Columns["prize_info"].HeaderText = "Приз";
             }
             else if (category == "Билеты" && dataGrid.Columns.Contains("id"))
             {
-            dataGrid.Columns["id"].HeaderText = "Номер";
-            dataGrid.Columns["price"].HeaderText = "Цена";
-            dataGrid.Columns["benefit"].HeaderText = "Выигрыш";
-            dataGrid.Columns["owner"].HeaderText = "Владелец";
-            dataGrid.Columns["circulation"].HeaderText = "Тираж";
+                dataGrid.Columns["id"].HeaderText = "Номер";
+                dataGrid.Columns["price"].HeaderText = "Цена";
+                dataGrid.Columns["benefit"].HeaderText = "Выигрыш";
+                dataGrid.Columns["owner"].HeaderText = "Владелец";
+                dataGrid.Columns["circulation"].HeaderText = "Тираж";
             }
             else if (category == "Лотереи" && dataGrid.Columns.Contains("id"))
             {
-            dataGrid.Columns["id"].HeaderText = "ID";
-            dataGrid.Columns["type"].HeaderText = "Тип";
-            dataGrid.Columns["name"].HeaderText = "Название";
-            dataGrid.Columns["date"].HeaderText = "Период";
-            dataGrid.Columns["prize_fund"].HeaderText = "Фонд";
+                dataGrid.Columns["id"].HeaderText = "ID";
+                dataGrid.Columns["type"].HeaderText = "Тип";
+                dataGrid.Columns["name"].HeaderText = "Название";
+                dataGrid.Columns["date"].HeaderText = "Период";
+                dataGrid.Columns["prize_fund"].HeaderText = "Фонд";
             }
 
         }
@@ -184,5 +184,5 @@ namespace Lottery
         {
             Application.Exit();
         }
-    }
+        }
 }

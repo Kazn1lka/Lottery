@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            TreeNode treeNode4 = new TreeNode("Лотереи");
-            TreeNode treeNode5 = new TreeNode("Билеты");
-            TreeNode treeNode6 = new TreeNode("Призы");
+            TreeNode treeNode1 = new TreeNode("Лотереи");
+            TreeNode treeNode2 = new TreeNode("Билеты");
+            TreeNode treeNode3 = new TreeNode("Призы");
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Main));
             splitContainer1 = new SplitContainer();
             ElementTree = new TreeView();
@@ -76,13 +76,13 @@
             ElementTree.Font = new Font("Segoe UI", 20F);
             ElementTree.Location = new Point(0, 258);
             ElementTree.Name = "ElementTree";
-            treeNode4.Name = "Lottery";
-            treeNode4.Text = "Лотереи";
-            treeNode5.Name = "Tickets";
-            treeNode5.Text = "Билеты";
-            treeNode6.Name = "Prizes";
-            treeNode6.Text = "Призы";
-            ElementTree.Nodes.AddRange(new TreeNode[] { treeNode4, treeNode5, treeNode6 });
+            treeNode1.Name = "Lottery";
+            treeNode1.Text = "Лотереи";
+            treeNode2.Name = "Tickets";
+            treeNode2.Text = "Билеты";
+            treeNode3.Name = "Prizes";
+            treeNode3.Text = "Призы";
+            ElementTree.Nodes.AddRange(new TreeNode[] { treeNode1, treeNode2, treeNode3 });
             ElementTree.Size = new Size(536, 735);
             ElementTree.TabIndex = 0;
             ElementTree.AfterSelect += ElementTree_AfterSelect;
@@ -151,13 +151,16 @@
             // 
             // dataGrid
             // 
+            dataGrid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGrid.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGrid.Location = new Point(3, 178);
+            dataGrid.Dock = DockStyle.Fill;
+            dataGrid.Location = new Point(0, 0);
             dataGrid.Name = "dataGrid";
+            dataGrid.ReadOnly = true;
             dataGrid.RowHeadersVisible = false;
             dataGrid.RowHeadersWidth = 82;
             dataGrid.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGrid.Size = new Size(1066, 815);
+            dataGrid.Size = new Size(1069, 993);
             dataGrid.TabIndex = 0;
             dataGrid.CellFormatting += dataGrid_CellFormatting;
             // 
